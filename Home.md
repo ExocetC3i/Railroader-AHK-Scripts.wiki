@@ -1,8 +1,8 @@
 ## Instructions for Use
 
-1. Install [AutoHotKey v2](https://www.autohotkey.com/)
+1. Install [AutoHotkey v2](https://www.autohotkey.com/)
 2. Download _RailroaderScripts.ahk_ to your local PC to a location of your choosing.
-3. **OPTIONAL ** edit the script file to change the hotkey inputs to your liking. Reference the [AHK key list](https://www.autohotkey.com/docs/v2/KeyList.htm).
+3. **OPTIONAL** edit the script file to change the hotkey inputs to your liking. Reference the [AHK key list](https://www.autohotkey.com/docs/v2/KeyList.htm).
 4. Run the AHK script file 
 5. Play Railroader
 
